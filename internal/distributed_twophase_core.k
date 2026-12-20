@@ -1,4 +1,4 @@
-namespace core;
+namespace distributed_twophase_core;
 
 import std;
 

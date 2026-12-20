@@ -1,7 +1,7 @@
 namespace distributed_twophase;
 
 import std;
-import .internal.core;
+import .internal.distributed_twophase_core;
 
 struct CommitDecision {
     ok:        bool = false,
@@ -22,7 +22,7 @@ fn prepare_commit(votes: const i64[:], n: i64) -> CommitDecision {
     }
     var yes_cnt: i64 = 0;
     for i in 0..n {
-        if !core::valid_vote(votes[i]) {
+        if !distributed_twophase_core::valid_vote(votes[i]) {
             return CommitDecision { ok: false, rc: 1, committed: false, yes_votes: 0 };
         }
         if votes[i] == 1 { yes_cnt += 1; }

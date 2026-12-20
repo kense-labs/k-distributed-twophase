@@ -1,6 +1,6 @@
 package {
     name = "distributed_twophase"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K0796 K 两阶段提交 (数据与存储 / 分布式协调)"
