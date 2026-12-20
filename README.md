@@ -1,6 +1,6 @@
 # k-distributed-twophase
 
-K0796 · 两阶段提交 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0796 · 两阶段提交 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 两阶段提交(2PC)协调器，仅当全部参与者均投 YES(1) 时决议 COMMIT，任一 NO(2) 或失联(0) 强制全局 ABORT。
 
@@ -11,7 +11,7 @@ K0796 · 两阶段提交 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import distributed_twophase;`：
 
 ```sh
-k add kense-labs/k-distributed-twophase --version "^0.1.0"
+k add kense-labs/k-distributed-twophase --version "^0.1.1"
 k lock
 k audit
 ```
