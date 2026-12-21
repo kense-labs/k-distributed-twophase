@@ -10,13 +10,13 @@ struct CommitDecision {
     yes_votes: i64  = 0,
 }
 
-fn twophase_diagnostic(rc: i64) -> const u8[:] {
+inline fn twophase_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid participant count or vote code"; }
     return "unanimous YES not reached; transaction aborted";
 }
 
-fn prepare_commit(votes: const i64[:], n: i64) -> CommitDecision {
+inline fn prepare_commit(votes: const i64[:], n: i64) -> CommitDecision {
     if n <= 0 || n > 8 || n > votes.len {
         return CommitDecision { ok: false, rc: 1, committed: false, yes_votes: 0 };
     }
